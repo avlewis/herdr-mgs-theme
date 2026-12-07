@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+<rect width="320" height="200" fill="#040707"/><line x1="0" y1="22.5" x2="320" y2="22.5" stroke="#18302a"/>
+<circle cx="10" cy="11" r="2.5" fill="#ff5f57"/><circle cx="18" cy="11" r="2.5" fill="#febc2e"/><circle cx="26" cy="11" r="2.5" fill="#28c840"/>
+<rect x="36" y="7" width="16" height="8" fill="#0b1a1e" stroke="#2a7684" stroke-width="0.7"/><text x="38" y="13.4" font-family="Futura, sans-serif" font-size="5" font-weight="700" fill="#93b4c2">LIFE</text>
+<rect x="56" y="8.5" width="58" height="5" fill="none" stroke="#93b4c2" stroke-width="0.7"/><rect x="57" y="9.3" width="17" height="3.4" fill="#2a7684"/><rect x="75" y="9.3" width="17" height="3.4" fill="#59c9d6"/><rect x="93" y="9.3" width="20" height="3.4" fill="#ffd23a"/>
+<rect x="124" y="5" width="56" height="13" fill="#0e2a1d" stroke="#2c6b50"/><rect x="124" y="5" width="56" height="1.5" fill="#6dfca8"/><rect x="184" y="5" width="42" height="13" fill="none" stroke="#18302a"/>
+<rect x="0" y="23" width="216" height="177" fill="#070b0c"/><rect x="0" y="23" width="2" height="12" fill="#6dfca8"/><line x1="0" y1="35.5" x2="216" y2="35.5" stroke="#18302a"/>
+<g fill="#c6d8ce" opacity="0.75"><rect x="10" y="46" width="120" height="3"/><rect x="10" y="54" width="92" height="3"/><rect x="10" y="62" width="140" height="3"/><rect x="10" y="78" width="70" height="3" fill="#5fe08f"/><rect x="10" y="86" width="110" height="3"/><rect x="10" y="94" width="84" height="3" fill="#f2c94c"/></g>
+<rect x="10" y="180" width="5" height="9" fill="#6dfca8"/><line x1="216.5" y1="23" x2="216.5" y2="200" stroke="#18302a"/>
+<rect x="224" y="28" width="3" height="3" fill="#6dfca8"/><text x="231" y="32" font-family="Futura, sans-serif" font-size="5.5" font-weight="700" fill="#6dfca8" letter-spacing="0.8">CODEC</text>
+<rect x="224" y="37" width="28" height="46" fill="#1f8f5c" stroke="#38b97a" stroke-width="0.8"/>
+<ellipse cx="238.0" cy="56.32" rx="7.5600000000000005" ry="10.12" fill="#58d99a"/><path d="M225 82.5c1.4000000000000001 -12.88 7.0 -15.180000000000001 13.0 -15.180000000000001s11.200000000000001 2.3000000000000003 13.0 15.180000000000001z" fill="#136b43"/>
+<rect x="284" y="37" width="28" height="46" fill="#1f8f5c" stroke="#1f7a50" stroke-width="0.8"/>
+<ellipse cx="298.0" cy="56.32" rx="7.5600000000000005" ry="10.12" fill="#58d99a"/><path d="M285 82.5c1.4000000000000001 -12.88 7.0 -15.180000000000001 13.0 -15.180000000000001s11.200000000000001 2.3000000000000003 13.0 15.180000000000001z" fill="#136b43"/>
+<rect x="255" y="37" width="26" height="46" fill="#020d08" stroke="#18302a" stroke-width="0.7"/>
+<rect x="258" y="50.0" width="2" height="2.0" fill="#6dfca8"/>
+<rect x="261" y="48.7" width="2" height="3.3" fill="#6dfca8"/>
+<rect x="264" y="47.4" width="2" height="4.6" fill="#6dfca8"/>
+<rect x="267" y="46.1" width="2" height="5.9" fill="#6dfca8"/>
+<rect x="270" y="44.8" width="2" height="7.2" fill="#6dfca8"/>
+<rect x="273" y="43.5" width="2" height="8.5" fill="#6dfca8"/>
+<rect x="276" y="42.2" width="2" height="9.8" fill="#6dfca8"/>
+<text x="268" y="66" text-anchor="middle" font-family="Menlo, monospace" font-size="6.5" fill="#6dfca8">140.85</text><text x="268" y="77" text-anchor="middle" font-family="Futura, sans-serif" font-size="4" font-weight="700" fill="#1f7a50">TUNE</text>
+<rect x="224" y="87" width="88" height="11" fill="#06120d" stroke="#18302a" stroke-width="0.7"/><rect x="224" y="87" width="1.5" height="11" fill="#6dfca8"/><rect x="229" y="90" width="40" height="2.4" fill="#eafaf1"/><rect x="229" y="94" width="28" height="1.6" fill="#567867"/>
+<rect x="224" y="101" width="9" height="15" fill="#1f8f5c" stroke="#ff3b30" stroke-width="0.8"/>
+<ellipse cx="228.5" cy="107.3" rx="2.43" ry="3.3" fill="#58d99a"/><path d="M225 115.5c0.45 -4.2 2.25 -4.95 3.5 -4.95s3.6 0.75 3.5 4.95z" fill="#136b43"/>
+<rect x="235" y="101" width="9" height="15" fill="#1f8f5c" stroke="#ffd23a" stroke-width="0.8"/>
+<ellipse cx="239.5" cy="107.3" rx="2.43" ry="3.3" fill="#58d99a"/><path d="M236 115.5c0.45 -4.2 2.25 -4.95 3.5 -4.95s3.6 0.75 3.5 4.95z" fill="#136b43"/>
+<rect x="246" y="101" width="9" height="15" fill="#1f8f5c" stroke="#1f7a50" stroke-width="0.8"/>
+<ellipse cx="250.5" cy="107.3" rx="2.43" ry="3.3" fill="#58d99a"/><path d="M247 115.5c0.45 -4.2 2.25 -4.95 3.5 -4.95s3.6 0.75 3.5 4.95z" fill="#136b43"/>
+<rect x="257" y="101" width="9" height="15" fill="#1f8f5c" stroke="#18302a" stroke-width="0.8"/>
+<ellipse cx="261.5" cy="107.3" rx="2.43" ry="3.3" fill="#58d99a"/><path d="M258 115.5c0.45 -4.2 2.25 -4.95 3.5 -4.95s3.6 0.75 3.5 4.95z" fill="#136b43"/>
+<line x1="216" y1="121.5" x2="320" y2="121.5" stroke="#18302a"/><rect x="224" y="126" width="3" height="3" fill="#6dfca8"/><text x="231" y="130" font-family="Futura, sans-serif" font-size="5.5" font-weight="700" fill="#6dfca8" letter-spacing="0.8">SOLITON RADAR</text>
+<rect x="224" y="134" width="88" height="30" fill="#061a11" stroke="#38b97a" stroke-width="0.7"/><rect x="228" y="138" width="38" height="22" fill="#6dfca8" fill-opacity="0.14" stroke="#6dfca8" stroke-width="0.6"/><rect x="270" y="138" width="38" height="22" fill="#6dfca8" fill-opacity="0.05" stroke="#1f7a50" stroke-width="0.6"/>
+<path d="M244 151l13 -6a13 13 0 0 1 1.5 9z" fill="#59c9d6" fill-opacity="0.4"/><circle cx="244" cy="151" r="1.8" fill="#6dfca8"/><path d="M290 148l-12 6a13 13 0 0 1 -2 -9z" fill="#ffd23a" fill-opacity="0.35"/><circle cx="290" cy="148" r="1.8" fill="#ffd23a"/>
+<line x1="216" y1="168.5" x2="320" y2="168.5" stroke="#18302a"/><rect x="224" y="173" width="3" height="3" fill="#6dfca8"/><text x="231" y="177" font-family="Futura, sans-serif" font-size="5.5" font-weight="700" fill="#6dfca8" letter-spacing="0.8">MEMORY</text>
+<g font-family="Menlo, monospace" font-size="6" fill="#6dfca8"><text x="224" y="187">140.85</text><text x="224" y="196" fill="#1f7a50">141.12</text></g><rect x="252" y="183" width="36" height="2.6" fill="#eafaf1"/><rect x="252" y="192" width="28" height="2.6" fill="#b7d2c5"/><rect x="300" y="182" width="12" height="5" fill="#ff3b30"/>
+</svg>

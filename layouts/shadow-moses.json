@@ -1,0 +1,170 @@
+{
+  "id": "root",
+  "type": "column",
+  "title": "Shadow Moses",
+  "preview": "mods/shadow-moses/preview.svg",
+  "titlebar": "none",
+  "traffic_lights": [
+    14,
+    16
+  ],
+  "theme": "tactical-espionage",
+  "colors": {
+    "working": "#6dfca8",
+    "done": "#ffd23a"
+  },
+  "background": "chrome",
+  "terminal_padding": [
+    8,
+    14
+  ],
+  "toast": "shadow-moses",
+  "resizable": false,
+  "options": {
+    "interface_sounds": {
+      "kind": "switch",
+      "label": "Interface sounds",
+      "description": "Codec and menu sounds on clicks. The sounds for an agent that needs you or has finished are in Alerts.",
+      "default": true
+    }
+  },
+  "children": [
+    {
+      "id": "top",
+      "type": "block",
+      "size": {
+        "px": 46
+      },
+      "window_drag": true,
+      "content": {
+        "mod": "shadow-moses",
+        "props": {
+          "role": "top"
+        }
+      }
+    },
+    {
+      "id": "body",
+      "type": "row",
+      "divider": {
+        "width": 1,
+        "color": "border",
+        "hover": "accent",
+        "active": "accent"
+      },
+      "children": [
+        {
+          "id": "main",
+          "type": "block",
+          "background": "border",
+          "content": {
+            "tab": "active",
+            "pane": {
+              "gap": 1,
+              "background": "background",
+              "border": {
+                "width": 1,
+                "color": "background"
+              },
+              "focus": {
+                "width": 1,
+                "color": "accent"
+              },
+              "focus_lone": false,
+              "veil": 0.2,
+              "lone": true,
+              "header": {
+                "content": {
+                  "mod": "shadow-moses",
+                  "props": {
+                    "role": "pane"
+                  }
+                },
+                "height": 28
+              }
+            }
+          }
+        },
+        {
+          "id": "sidebar",
+          "type": "column",
+          "size": {
+            "px": 272
+          },
+          "min": 220,
+          "max": 420,
+          "resizable": false,
+          "children": [
+            {
+              "id": "codec",
+              "type": "block",
+              "size": {
+                "px": 294
+              },
+              "content": {
+                "mod": "shadow-moses",
+                "props": {
+                  "role": "codec"
+                }
+              }
+            },
+            {
+              "id": "radar",
+              "type": "block",
+              "size": {
+                "px": 206
+              },
+              "content": {
+                "mod": "shadow-moses",
+                "props": {
+                  "role": "radar"
+                }
+              }
+            },
+            {
+              "id": "agents",
+              "type": "block",
+              "size": {
+                "weight": 3
+              },
+              "min": 70,
+              "content": {
+                "mod": "shadow-moses",
+                "props": {
+                  "role": "agents"
+                }
+              }
+            },
+            {
+              "id": "spaces",
+              "type": "block",
+              "size": {
+                "weight": 2
+              },
+              "min": 70,
+              "content": {
+                "mod": "shadow-moses",
+                "props": {
+                  "role": "spaces"
+                }
+              }
+            },
+            {
+              "id": "foot",
+              "type": "block",
+              "size": {
+                "px": 44
+              },
+              "content": {
+                "mod": "shadow-moses",
+                "props": {
+                  "role": "foot"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

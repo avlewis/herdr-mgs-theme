@@ -1,0 +1,8 @@
+# Written into a mod's folder by `herdr-app check`; Herdr makes them again.
+gpui-kit.d.ts
+jsconfig.json
+
+# Where install.sh keeps the files it replaced.
+.backup/
+
+.DS_Store
